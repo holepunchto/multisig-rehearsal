@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "bare-crypto": "^1.18.0",
-    "bare-rehearsal": "file:../bare-rehearsal",
+    "bare-rehearsal": "1.0.0",
     "paparam": "^1.16.0"
   },
   "devDependencies": {
