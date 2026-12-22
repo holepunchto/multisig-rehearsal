@@ -1,0 +1,37 @@
+{
+  "name": "multisig-rehearsal",
+  "version": "0.0.0",
+  "description": "Rehearse a Pear app's move to multisig in a simulated terminal: pear's real command grammar, faked results",
+  "main": "index.js",
+  "bin": "bin.js",
+  "files": [
+    "bin.js",
+    "index.js",
+    "lib",
+    "NOTICE"
+  ],
+  "scripts": {
+    "start": "bare bin.js",
+    "test": "brittle-bare test/index.js",
+    "format": "prettier --write . && lunte --fix",
+    "lint": "prettier --check . && lunte"
+  },
+  "dependencies": {
+    "bare-crypto": "^1.18.0",
+    "bare-rehearsal": "file:../bare-rehearsal",
+    "paparam": "^1.16.0"
+  },
+  "devDependencies": {
+    "bare-ansi-escapes": "^2.2.4",
+    "bare-fs": "^4.10.0",
+    "bare-os": "^3.9.4",
+    "bare-path": "^3.1.2",
+    "bare-tui": "^0.3.0",
+    "brittle": "^4.6.1",
+    "lunte": "^1.8.7",
+    "prettier": "^3.10.3",
+    "prettier-config-holepunch": "^2.0.0"
+  },
+  "author": "Holepunch Inc",
+  "license": "Apache-2.0"
+}
