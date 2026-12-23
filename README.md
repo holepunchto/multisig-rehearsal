@@ -1,17 +1,7 @@
 # multisig-rehearsal
 Rehearse a Pear app's move to multisig in a simulated terminal
 
-Rehearse taking a Pear app to multisig, in a terminal that only pretends.
-
-It is for the order of operations, not for a working signed drive. You type
-real `pear` commands, in full, in the order the migration needs them. The
-terminal checks them with pear's own command definitions (taken from pear
-3.8.1), so arguments, flags, `--help` and usage errors are the real ones. Then
-it fakes what the command would do, on a small made-up network: two seeders, a
-user who installed the app, and as many signers as you make keys for. Where real
-pear refuses something, the rehearsal refuses it with pear's code and wording.
-Where real pear lets a mistake through without a word, so does the rehearsal,
-and then points it out.
+You type real `pear` commands, in full. The terminal checks them with pear's own command definitions, so arguments, flags, `--help` and usage errors are the real ones. Then it fakes what the command would do, on a small made-up network: two seeders, a user who installed the app, and as many signers as you make keys for. 
 
 Nothing is staged, seeded or signed anywhere. Your real pear is not used.
 
@@ -20,11 +10,9 @@ npm install
 npm start          # or: bare bin.js
 ```
 
-Until bare-rehearsal is published, it is a `file:` dependency: clone it next to this folder
-(`../bare-rehearsal`) before `npm install`.
-
-Your place is kept in `~/.multisig-rehearsal/state.json`. `--fresh` starts
-over, with a new journal (write a `report` first to keep the old one), `--state <file>` keeps it somewhere else, `--no-save` keeps nothing.
+Your place is kept in `~/.multisig-rehearsal/state.json`.
+`--fresh` starts over, with a new journal 
+use `report` to create a file to send us for feedback.
 
 ## What it covers
 
